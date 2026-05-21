@@ -1,0 +1,17 @@
+{
+  "name": "personal-agent",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@slack/bolt": "^4.7.2",
+    "dotenv": "^17.4.2"
+  }
+}
